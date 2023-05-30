@@ -1,0 +1,3 @@
+Each candlestick is composed of a body and two wicks, or shadows, which represent the opening, closing, high, and low prices of the asset during that time period. The body of the candlestick represents the opening and closing prices, while the wicks represent the high and low prices.
+
+Candlestick charts are useful because they allow traders to quickly and easily visualize price movements and identify trends, patterns, and potential changes in market sentiment. They can also help traders identify potential support and resistance levels, which can be useful for making trading decisions.
